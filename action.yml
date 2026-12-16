@@ -1,0 +1,8 @@
+name: containerfile-audit
+branding:
+  icon: shield
+  color: purple
+runs:
+  using: "node20"
+  main: "bin/containerfile-audit.mjs"
+description: "Scan Dockerfiles and Containerfiles for security issues."

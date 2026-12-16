@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["lazarus426666"],
+  "name": "io.github.lazarus426666/docker-audit",
+  "description": "Audit Dockerfiles and Containerfiles for common security issues.",
+  "websiteUrl": "https://app.toolshield-audit.workers.dev/docker",
+  "mcpUrl": "https://app.toolshield-audit.workers.dev/mcp/docker"
+}

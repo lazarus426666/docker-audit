@@ -1,0 +1,23 @@
+{
+  "name": "containerfile-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Dockerfile and Containerfile security auditor",
+  "type": "module",
+  "bin": {
+    "containerfile-audit": "./bin/containerfile-audit.mjs"
+  },
+  "exports": {
+    ".": "./src/audit.js"
+  },
+  "files": ["bin/", "src/", "README.md", "LICENSE", "server.json", "glama.json", "action.yml"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["docker", "dockerfile", "containerfile", "security", "audit", "sarif", "mcp"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "https://github.com/lazarus426666/docker-audit.git" },
+  "homepage": "https://github.com/lazarus426666/docker-audit",
+  "bugs": { "url": "https://github.com/lazarus426666/docker-audit/issues" },
+  "mcpName": "io.github.lazarus426666/docker-audit"
+}
