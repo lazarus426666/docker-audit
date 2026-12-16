@@ -1,0 +1,6 @@
+name: docker-audit
+version: 1.0.0
+description: Docker and Containerfile security auditor.
+transport: http
+server:
+  url: https://app.toolshield-audit.workers.dev/mcp/docker
