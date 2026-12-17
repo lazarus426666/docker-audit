@@ -17,7 +17,7 @@
   "license": "MIT",
   "engines": { "node": ">=18" },
   "repository": { "type": "git", "url": "https://github.com/lazarus426666/docker-audit.git" },
-  "homepage": "https://github.com/lazarus426666/docker-audit",
+  "homepage": "https://app.toolshield-audit.workers.dev/docker",
   "bugs": { "url": "https://github.com/lazarus426666/docker-audit/issues" },
   "mcpName": "io.github.lazarus426666/docker-audit"
 }
